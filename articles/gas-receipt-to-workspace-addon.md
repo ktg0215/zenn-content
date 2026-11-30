@@ -175,3 +175,6 @@ function savePdf(pdfBlob, fileName, folderId) {
 
 この記事で作ったアドオン「フォーム回答で領収書・修了証PDF」は、Google Workspace Marketplace で公開しています（自作です）。GAS・アドオン・外注の比べ方はこちらにまとめました。
 https://dev-tools-hub.xyz/blog/google-form-receipt-pdf/?utm_source=zenn&utm_medium=article&utm_content=forms-pdf&utm_campaign=forms-pdf
+
+同じ作り手で、スプレッドシートの住所録からはがきの宛名を縦書きの PDF にするアドオンも出しています（PDF はブラウザの中で作り、住所録の中身はサーバーに送りません）。
+https://dev-tools-hub.xyz/atena/?utm_source=zenn&utm_medium=article&utm_campaign=gas-receipt&utm_content=atena
